@@ -1,0 +1,13 @@
+# 빌드 아티팩트
+*.o
+quiz_serv
+quiz_clnt
+*.exe
+*.log
+
+# 에디터/IDE
+.vscode/
+.DS_Store
+
+# 공유/민감파일
+*.env
